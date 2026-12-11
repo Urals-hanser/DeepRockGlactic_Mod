@@ -1,0 +1,13 @@
+# Local builds and extracted Unreal assets
+*.pak
+*.uasset
+*.uexp
+*.ubulk
+build/
+/.drg-dev/
+
+# Local tools and Python caches
+/.venv/
+/tools/
+__pycache__/
+*.py[cod]
